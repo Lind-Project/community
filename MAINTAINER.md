@@ -15,5 +15,6 @@ entails and how maintainers are added or removed, see [GOVERNANCE.md](GOVERNANCE
 | Vidya Lakshmi Rajagopalan | [@vidyalakshmir](https://github.com/vidyalakshmir) | NYU | Lind as a shared library; lind-wasm |
 | Nick Renner | [@rennergade](https://github.com/rennergade) | NYU (alumnus) | high-level design |
 | Natasha Hemmings | [@tashabits](https://github.com/tashabits) | engageLively | CI / CD |
+| Mayank Gite | [@drapl0n](https://github.com/drapl0n) | NYU | 3i in Linux kernel; lind-wasm |
 
-The lind-wasm codebase is maintained jointly by Alice, Qianxi, and Vidya.
+The lind-wasm codebase is maintained jointly by Alice, Qianxi, Mayank, and Vidya.
